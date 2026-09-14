@@ -1,32 +1,24 @@
 # Bill of Material (BOM)
 
-## Electronics
+## Introduction
 
-The boards listed below are part of the MC1210F device. Please find the list of materials serarated for each board.
+The below tables list all materials and parts used to build the Midi Controller MC1210F.
+Each entry inside this bill of material contains a column regarding its *RoHS*, *REACH* or full *CE* conformity.
 
-### MC1210F Mainboard
-<csv intern:products:mc1210f:02_hardware:bom:mc1210f_pcb_main.csv></csv>
+The following terms are being used to summarize the compliance.
 
-### MC1210F Keyboard
-<csv intern:products:mc1210f:02_hardware:bom:mc1210f_pcb_keys.csv></csv>
+| Term | Meaning for *RoHS* | Meaning for *REACH* | Meaning for *CE* |
+| --- | --- | --- | --- |
+| n/a | The material or part is primarily not regulated unter the given directive | The material or part is primarily not regulated unter the given directive | The material or part is primarily not regulated unter the given directive |
+| yes | RoHS conformity is officially declared. No hazardous materials are contained in this product/part. | The material or part does not contain any ingredients which are listed in REACH or SVHC candidates.| There is an office CE conformity declaration. We assume a derived confirmity for this part in our product. |
 
-### Display Board
+### Open Points / Do not forget
 
-
-## Mechanics
-
-<csv intern:products:mc1210f:02_hardware:bom:mc1210f_mechanics.csv></csv>
-
-Do not forget:
 - Knobs
 - Head-set Inserts
 - Screws
-
-## Process Materials
-
-<csv intern:products:mc1210f:02_hardware:bom:mc1210f_materials.csv></csv>
-
-Do not forget:
 - Aluminium Foil
 - Filament
 - Soldering material
+
+<jsonview prefix="N-" media="intern:products:mc1210f:02_hardware:bom:mc1210f_bom.json"></jsonview>
